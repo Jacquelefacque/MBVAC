@@ -77,8 +77,8 @@ const translations = {
     `,
     "prevention-services-title": "Prevention",
     "treatment-services-title": "Treatment",
-    "infant-care-title": "Infant Care",
-    "infant-care-description": `
+    "newborn-care-title": "Newborn Care",
+    "newborn-care-description": `
       <ul>
         <li>Monthly check-ups</li>
         <li>Vaccination</li>
@@ -221,9 +221,6 @@ const translations = {
     "hearing-impaired-info": `
       For people with hearing impairments, we provide communication via email. `,
     "services-title": "Our Services",
-    "newborn-care-title": "Newborn Care",
-    "newborn-care-description":
-      "Pre-birth familiarization with parents, our staff, and our center's operations. We provide answers to expectant parents' questions. We confirm in the mother's passport our commitment to take the newborn into our care. After birth, we reserve special time for new parents and the newborn's first visit. If the newborn has a problem, we can be reached both during and outside working hours.",
     "vaccination-title-big-services": "Vaccination",
     "certificates-title": "Certificates",
     "certificates-description": `
@@ -324,8 +321,8 @@ const translations = {
     `,
     "prevention-services-title": "Profilakse",
     "treatment-services-title": "Ārstēšana",
-    "infant-care-title": "Zīdaiņi",
-    "infant-care-description": `
+    "newborn-care-title": "Jaundzimušā aprūpe",
+    "newborn-care-description": `
       <ul>
         <li>Ikmēneša apskates</li>
         <li>Vakcinācija</li>
@@ -381,9 +378,6 @@ const translations = {
       C. 13.00 - 19.00<br>
       P. 10.00 - 14.00`,
     "services-title": "Mūsu pakalpojumi",
-    "newborn-care-title": "Jaundzimušā aprūpe",
-    "newborn-care-description":
-      "Pirmsdzemdību iepazīšanās ar vecākiem, mūsu darbiniekiem un centra darbību. Sniedzam atbildes uz topošo vecāku jautājumiem. Mātes pasē apstiprinām apņemšanos ņemt jaundzimušo savā aprūpē. Pēc dzemdībām rezervējam īpašu laiku jaunajiem vecākiem un jaundzimušā bērniņa pirmajai vizītei. Ja jaundzimušajam radusies problēma, iespējams sazvanīt gan darba laikos, gan ārpus tā. Pēc vecāku vēlēšanās dodamies arī mājas vizītē pie jaundzimušā.",
     "vaccination-title-big-services": "Vakcinācija",
     "certificates-title": "Izziņas",
     "certificates-description": `
@@ -752,16 +746,12 @@ function loadSection(section) {
             <div data-key="prevention-description"></div>
           </div>
           <div class="service-item">
-            <h2 data-key="infant-care-title">Infant Care</h2>
-            <div data-key="infant-care-description"></div>
-          </div>
-          <div class="service-item">
             <h2 data-key="wound-care-title">Wound Care and Dressing</h2>
             <div data-key="wound-care-description"></div>
           </div>
           <div class="service-item">
             <h2 data-key="newborn-care-title">Newborn Care</h2>
-            <p data-key="newborn-care-description"></p>
+            <div data-key="newborn-care-description"></div>
           </div>
           <div class="service-item">
             <h2 data-key="certificates-title">Certificates</h2>
